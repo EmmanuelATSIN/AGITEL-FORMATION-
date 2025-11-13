@@ -1,0 +1,92 @@
+/* Style général */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #155730;
+    color: white;
+    padding: 1em 0;
+    text-align: center;
+    position: relative;
+}
+
+/* Logo section */
+.logo h3 {
+    margin: 0;
+    font-size: 1.8em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* List styling */
+.logo li {
+    list-style: none;
+    margin: 1em 0;
+    padding: 0.5em 1em;
+    background-color: white;
+    color: #333;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Strong text */
+.logo li strong {
+    color: #1b6331;
+    font-size: 1.1em;
+}
+
+/* Navigation menu */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background-color: #16562a;
+}
+
+nav ul li {
+    margin: 0 1em;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1em;
+    padding: 0.5em 1em;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #175b29;
+}
+
+/* Image styling */
+nav ul img {
+    max-height: 50px;
+    margin-left: 10px;
+}
+
+/* Media queries for responsiveness */
+@media (max-width: 768px) {
+    .logo li {
+        font-size: 0.9em;
+    }
+
+    nav ul {
+        flex-direction: column;
+        padding: 0.5em;
+    }
+
+    nav ul li {
+        margin: 0.5em 0;
+}
+}
